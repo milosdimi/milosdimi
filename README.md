@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Milos%20Dimitrijevic&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Angular%20%26%20Django%20%E2%80%A2%20Kufstein%2C%20Austria&descAlignY=62&descSize=17" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Milos%20Dimitrijevic&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20Angular%20%2F%20Django%20%E2%80%A2%20Kufstein%2C%20Austria&descAlignY=62&descSize=17" width="100%" alt="Header" />
 </p>
 
 <p align="center">
